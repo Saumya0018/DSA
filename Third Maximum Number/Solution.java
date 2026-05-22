@@ -1,3 +1,5 @@
+import java.util.*;
+
 class Solution {
     public int thirdMax(int[] nums) {
         
@@ -6,7 +8,7 @@ class Solution {
                               .distinct()
                               .toArray(Integer[]::new);
 
-        Array.sort(arr, Collections.reverseOrder());
+        Arrays.sort(arr, Collections.reverseOrder());
 
         if (arr.length >= 3) {
             return arr[2];
