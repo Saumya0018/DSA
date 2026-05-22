@@ -6,7 +6,7 @@ class Solution {
                               .distinct()
                               .toArray(Integer[]::new);
 
-        Arrays.sort(arr, Collections.reverseOrder());
+        Array.sort(arr, Collections.reverseOrder());
 
         if (arr.length >= 3) {
             return arr[2];
